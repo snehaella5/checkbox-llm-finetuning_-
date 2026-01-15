@@ -1,0 +1,7 @@
+torch
+transformers
+datasets
+pillow
+scikit-learn
+fastapi
+uvicorn

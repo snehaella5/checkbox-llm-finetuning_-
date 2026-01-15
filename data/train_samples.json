@@ -1,0 +1,14 @@
+[
+  {
+    "image": "checked_001.png",
+    "label": "checked"
+  },
+  {
+    "image": "unchecked_002.png",
+    "label": "unchecked"
+  },
+  {
+    "image": "ambiguous_003.png",
+    "label": "ambiguous"
+  }
+]
